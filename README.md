@@ -21,7 +21,7 @@ Details:
 - Lightweight (7 kB minzip)
 - Supports all ES2026 regex features
 - JS library with type definitions included
-- Available as a [Babel plugin](https://github.com/slevithan/babel-plugin-transform-regex), for no runtime cost and zero runtime dependencies
+- Available as a [Babel plugin](https://github.com/slevithan/babel-plugin-transform-regex) or an [unplugin](https://github.com/jeremy-code/unplugin-transform-regex), for no runtime cost and zero runtime dependencies
 - 🆕 Has a [VS Code extension](https://marketplace.visualstudio.com/items?itemName=Septh.vscode-regexplus) (3rd party) for highlighting Regex+ syntax
 
 ## 📜 Contents
@@ -878,7 +878,7 @@ rewrite('^ (ab | cd)', {flags: 'm'});
 
 ## ⚡ Performance
 
-The `regex` tag transpiles its input to native `RegExp` instances, so they operate with native performance. The use of `regex` can also be transpiled away via a [Babel plugin](https://github.com/slevithan/babel-plugin-transform-regex), avoiding the tiny overhead of transpiling at runtime.
+The `regex` tag transpiles its input to native `RegExp` instances, so they operate with native performance. The use of `regex` can also be transpiled away via a [Babel plugin](https://github.com/slevithan/babel-plugin-transform-regex) or an [unplugin](https://github.com/jeremy-code/unplugin-transform-regex), avoiding the tiny overhead of transpiling at runtime.
 
 For regexes that rely on or have the potential to trigger heavy backtracking, you can dramatically improve beyond native performance by using [atomic groups](#atomic-groups) or [possessive quantifiers](#possessive-quantifiers).
 
